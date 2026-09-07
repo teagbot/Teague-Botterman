@@ -1,6 +1,6 @@
 # Teague Botterman
 
-Computer Science and Astrophysics student at the University of Alberta.
+Undergraduate Computer Science and Astrophysics student at the University of Alberta.
 
 ---
 
@@ -11,7 +11,3 @@ Computer Science and Astrophysics student at the University of Alberta.
 
 ---
 
-### Current Work
-
-- Personal: Working on projects spanning AI agents, data pipelines, and scientific tooling.
-- Employment: Systems and IT Coordinator at Compass Rose Care Inc. (Calgary, AB)
